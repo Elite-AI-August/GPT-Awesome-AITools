@@ -89,6 +89,7 @@ This repo collects AI-related utilities.
 | Name | Description | Links | Fees | 
 | ---- | ----------------------------- | --- | --- |
 | Fliki | A website that converts text into audio and video | [URL](https://fliki.ai) | Free/Paid |
+| videos.social | Turns blogs, PDFs, and prompts into editable faceless videos | [URL](https://videos.social/?utm_source=elite-ai-august-gpt-awesome-aitools&utm_medium=directory&utm_campaign=listing-wave-d) | 1 free render; packs from $10 |
 | d-id | Generate digital human dubbing video based on text | [URL](https://studio.d-id.com) | Paid, use a certain amount of free trial |
 
 

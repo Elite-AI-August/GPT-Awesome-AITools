@@ -142,6 +142,7 @@
 | ---- | ----------------------------- | --- | --- | 
 | 剪映 |字幕生成语音、识别语音、一键图文成片，还有很便捷、强大的视频剪辑功能|[URL](https://www.capcut.cn/)|免费/vip|
 | Fliki | 將文字生成音频和视频的网站 | [URL](https://fliki.ai) | 免費/付費 |
+| videos.social | 把博客、PDF 和提示词变成可编辑的无脸视频 | [URL](https://videos.social/?utm_source=elite-ai-august-gpt-awesome-aitools&utm_medium=directory&utm_campaign=listing-wave-d) | 1 次免费渲染；积分包从 $10 起 |
 | d-id | 根据文字生成数字人的配音视频 | [URL](https://studio.d-id.com) | 付費，用一定的免费试用额度 |
 
 ### 学术科研
